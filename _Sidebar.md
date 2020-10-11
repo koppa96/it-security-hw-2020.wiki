@@ -1,3 +1,4 @@
+### [Tervezés](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s)
 **[1. Követelmények](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#k%C3%B6vetelm%C3%A9nyek)**  
 **[1.1. Funkcionális követelmények](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#funkcion%C3%A1lis-k%C3%B6vetelm%C3%A9nyek)**  
 **[1.2. Biztonsági követelmények](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#biztons%C3%A1gi-k%C3%B6vetelm%C3%A9nyek)**  
