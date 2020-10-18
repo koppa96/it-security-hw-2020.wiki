@@ -7,3 +7,5 @@
 **[1.3.2. Támadó modell kidolgozása](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#t%C3%A1mad%C3%B3-modell-kidolgoz%C3%A1sa)**  
 **[2. Architektúra tervek](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#architekt%C3%BAra-tervek)**  
 **[2.1. A rendszer struktúrája](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#a-rendszer-strukt%C3%BAr%C3%A1ja)**  
+**[3. Felhasznált technológiák](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#felhaszn%C3%A1lt-technol%C3%B3gi%C3%A1k)**  
+**[4. Tesztelési tervek](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#tesztel%C3%A9si-tervek)**  
