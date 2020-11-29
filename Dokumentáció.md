@@ -15,7 +15,6 @@ Az alkalmazás az alábbi három jogosultsági szintet különbözteti meg:
 * **Bejelentkezett felhasználó**: aki nincs explicit adminisztrátor szerepkörben de bejelentkezett a rendszerbe. A feltöltött animációk közül csak a már elfogadottakat tekintheti meg. Kommentelhet, de nem törölheti más kommentjeit. Csak az általa feltöltött, vagy az általa már megvásárolt animációkat töltheti le.  
 * **Bejelentkezés nélküli felhasználó**: aki egyáltalán nem jelentkezett be. Számára csak az elfogadott animációk listázása, illetve az animációk megtekintése elérhető. Bejelentkezés után kerül át a fenti két szerepkör egyikébe aszerint, hogy adminisztrátor-e vagy sem.
 
-
 ## Accounting
 A logolás Serilog használatával történik. A kritikus végpontok hívása logolásra kerül, ennek segítségével utólag felderíthető, ha egy felhasználó például gyanúsan sok kritikus végpontot hívott meg, vagy egyáltalán melyik végpontokat használta.
 
