@@ -11,8 +11,8 @@
 **[4. Tesztelési tervek](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#tesztel%C3%A9si-tervek)**  
 
 
-### [Dokumentáció](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3)
-**[Authentication](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#authentication)**
-**[Authorization](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#authorization)**
-**[Accounting](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#accounting)**
-**[Tesztelés](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#tesztelés)**
+### [Dokumentáció](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3)  
+**[Authentication](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#authentication)**  
+**[Authorization](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#authorization)**  
+**[Accounting](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#accounting)**  
+**[Tesztelés](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#tesztelés)**  
