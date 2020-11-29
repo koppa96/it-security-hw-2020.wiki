@@ -11,7 +11,7 @@
 **[4. Tesztelési tervek](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#tesztel%C3%A9si-tervek)**  
 
 
-### [Dokumentáció](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3)  
+### [Dokumentáció](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3)  
 **[1. Natív komponens](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#nat%C3%ADv-komponens)**  
 **[2. Szerveralkalmazás](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#szerveralkalmaz%C3%A1s)**
 * **[2.1. Authentication](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#authentication)**  
