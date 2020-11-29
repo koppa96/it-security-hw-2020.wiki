@@ -28,7 +28,15 @@ Az osztálykönyvtár kifelé egyetlen függvényt biztosít, ennek definíciój
 - **ParseImage:** egy Parse által tartalmazott objektum, amely egy az animáció egy képének (CIFF) adatait tartalmazza.
 - **ImageBuilder:** feladata, hogy egy ParseImage objektumból egy megjeleníthető képet generáljon, kimenete egy Preview objektum, ami a nyers képet és annak hosszát tárolja.
 - **Defines:** a program definícióit és konfigurációs beállításait tartalmazza.
+
 ## Biztonság biztosítása
+Natív komponensről lévén szó, a programban különös figyelmet fektettünk a memória kezelés helyességére és biztonságosságára, ennek során a direkt memória foglalások (new) helyett smart pointereket (shared_ptr) használunk, redukálva a felszabadítatlan memóriából adódó hibákat.
+
+Ahol erre lehetőség van, figyelünk a túlindexelés elkerülésére, a maximális lehetséges hosszok (pl. foglalt memória méretéből adódóan) ellenőrzésével és tiszteletben tartásával.
+
+Ezen felül különböző (konfigurálható) követelményeket írunk elő a feldolgozandó adatok hosszára (pl. adatok maximális mérete) és integritására vonatkozóan (pl. a fájlnak fejléccel kell kezdődnie, amiből csak egy darab fordulhat elő), az egyes problémás, illetve veszélyes bemenetek elkerülése céljából.
+
+A fentiek mellett szigorúan ellenőrizzük, hogy a specifikációban megadott követelmények teljesülnek-e (pl. egy CIFF fájl tartalmának mérete a szélessége*magassága*3 kell, hogy legyen), amennyiben nem, a bemenetet hibásnak minősítjük.
 
 ## Tesztelés
 A programot kézzel, saját bemenetekkel, illetve a fuzzer (AFL) segítségével teszteltük, utóbbinak egy példa kimenete alább látható:
