@@ -1,6 +1,6 @@
-## Authentikáció
+## Authentication
 
-## Authorizáció
+## Authorization
 
 ## Accounting
 
