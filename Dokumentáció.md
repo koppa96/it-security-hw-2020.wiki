@@ -25,7 +25,11 @@ A logfájlok naponta új indexbe kerülnek, így azok feldolgozhatósága, keres
 Logolás egyszerre történik konzolra, valamint az ElasticSearch sinkjére is. Ezek a logok később az ES által könnyen visszakereshetők, vetíthetők, transzformálhatók. Grafikus megjelenítésre a Kibana használata javasolt.
 
 
-
 ## Tesztelés
+Az alkalmazást SonarQube használatával statikus analízisnek vetettük alá. A SonarQube az egyik legnépszerűbb statikus elemzési eszköz, többek között támogatja a C# nyelvet is.  
+A futás eredménye az alábbi képen látható:
+![SonarQube result](https://user-images.githubusercontent.com/22445736/100545874-79fefa00-325e-11eb-9176-9ba38afc637b.png)
+A képen látható, hogy biztonságosság szempontjából remekül vizsgázott az elkészült alkalmazás. A jelzett hibákat manuálisan felülvizsgáltuk, ezek java része jelentéktelen, a szemantikus HTML-lel kapcsolatos, így ezeket figyelmen kívül hagytuk.
 
+A vizsgálat nem terjedt ki a generált kódra, illetve a külső könyvtárakra. Ennek köszönhetően az eredmény az általunk megírt kód minőségét reflektálja, valós képet adva annak biztonságosságáról és megbízhatóságáról.
 
