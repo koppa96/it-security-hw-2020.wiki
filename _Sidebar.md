@@ -21,4 +21,5 @@
 * **[2.1. Authentication](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#21-authentication)**  
 * **[2.2. Authorization](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#22-authorization)**  
 * **[2.3. Accounting](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#23-accounting)**  
-* **[2.4. Tesztelés](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#24-tesztel%C3%A9s)**  
+* **[2.4. Biztonsági megoldások](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#24-biztons%C3%A1gi-megold%C3%A1sok)**  
+* **[2.5. Tesztelés](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#24-tesztel%C3%A9s)**  
