@@ -1,1 +1,7 @@
-TODO
+## Authentikáció
+
+## Authorizáció
+
+## Accounting
+
+## Tesztelés
