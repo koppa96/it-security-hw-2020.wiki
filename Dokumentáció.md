@@ -36,7 +36,7 @@ Ahol erre lehetőség van, figyelünk a túlindexelés elkerülésére, a maxim�
 
 Ezen felül különböző (konfigurálható) követelményeket írunk elő a feldolgozandó adatok hosszára (pl. adatok maximális mérete) és integritására vonatkozóan (pl. a fájlnak fejléccel kell kezdődnie, amiből csak egy darab fordulhat elő), az egyes problémás, illetve veszélyes bemenetek elkerülése céljából.
 
-A fentiek mellett szigorúan ellenőrizzük, hogy a specifikációban megadott követelmények teljesülnek-e (pl. egy CIFF fájl tartalmának mérete a szélessége*magassága*3 kell, hogy legyen), amennyiben nem, a bemenetet hibásnak minősítjük.
+A fentiek mellett szigorúan ellenőrizzük, hogy a specifikációban megadott követelmények teljesülnek-e (pl. egy CIFF fájl tartalmának mérete a szélessége * magassága * 3 kell, hogy legyen), amennyiben nem, a bemenetet hibásnak minősítjük.
 
 ## Tesztelés
 A programot kézzel, saját bemenetekkel, illetve a fuzzer (AFL) segítségével teszteltük, utóbbinak egy példa kimenete alább látható:
