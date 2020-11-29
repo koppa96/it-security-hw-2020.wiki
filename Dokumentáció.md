@@ -1,3 +1,9 @@
+# Natív komponens
+
+
+
+
+# Szerveralkalmazás
 ## Authentication
 A felhasználók azonosítását az ASP Identity végzi. Bejelentkezéskor a kapott felhasználói adatok alapján ellenőrzi a jelszó helyességét. A felhasználó adatai (azonosító, szerepkörök) egy sütibe kerülnek tárolásra, amelyet a hívó kliens visszakap.
 
