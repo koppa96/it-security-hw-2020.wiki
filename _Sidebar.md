@@ -9,3 +9,6 @@
 **[2.1. A rendszer struktúrája](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#a-rendszer-strukt%C3%BAr%C3%A1ja)**  
 **[3. Felhasznált technológiák](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#felhaszn%C3%A1lt-technol%C3%B3gi%C3%A1k)**  
 **[4. Tesztelési tervek](https://github.com/koppa96/it-security-hw-2020/wiki/1.-f%C3%A1zis:-Tervez%C3%A9s#tesztel%C3%A9si-tervek)**  
+
+
+### [Dokumentáció](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3)
