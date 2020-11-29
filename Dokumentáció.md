@@ -1,7 +1,36 @@
 # Natív komponens
+## Architektúra
+Az architektúra alapötlete az, hogy a program fő parse-olási funkcióit egy natív osztálykönyvtár tartalmazza, amit utána tetszőleges alkalmazásból fel lehet használni, mint statikus könyvtár (.lib fájl, C/C++ esetén), vagy mint dinamikus könyvtár (.dll / .so fájl, más nyelvekhez). A natív komponens egyetlen alkalmazásként is fordítható, ehhez további instrukciók a [Readme](https://github.com/koppa96/it-security-hw-2020) oldalon találhatók.
 
+### Projekt struktúrája
+A [projekt](https://github.com/koppa96/it-security-hw-2020/tree/main/parser) 3 alprojektre osztható, ezek:
+- **parser_core:** a parser fő funkcionalitása, ez alkotja az osztálykönyvtárat.
+- **parser_test:** C++ teszt alkalmazás, amely felhasználja parser_core-t. Egyetlen alkalmazásként történő fordítás esetén, ez az alkalmazás fő projektje.
+- **parser_test_cs:** C# teszt alkalmazás, amely felhasználja parser_core-t. Példakódként szolgál arra, hogy hogyan lehet az osztálykönyvtárat más technológiákkal készült alkalmazásokban (pl. az elkészített webshop) felhasználni.
 
+### Külső interface
+Az osztálykönyvtár kifelé egyetlen függvényt biztosít, ennek definíciója:
 
+`unsigned long long ParseAnimation(const char* in_buffer, unsigned long long in_len, char* out_buffer, unsigned long long out_len)`
+
+**Bemeneti paraméterek:**
+- **in_buffer:** bemeneti buffer, egy CAFF fájl nyers, bájtokban beolvasott tartalma.
+- **in_len:** bemeneti buffer hossza.
+- **out_buffer:** kimeneti buffer, ahová a hívó a kimenetet várja, tartalma a feldolgozott CAFF fájlhoz generált előnézet nyers bájtjai.
+- **out_buffer_len:** a kimeneti bufferben elférő bájtok maximális száma.
+
+**Kimenet:** a kimeneti bufferbe írt adatok tényleges hossza (mindig kisebb vagy egyenlő kell, hogy legyen a kimeneti buffer maximális hosszával).
+
+### Főbb komponensek
+- **LibApi:** a külső interface definícióit tartalmazza.
+- **Parser:** feladata egy CAFF fájl tartalmának feldolgozása és egy Parse objektum előállítása, gyakorlatilag egy parse-olási folyamatként is felfogható. A folyamat eredményeként kiválasztódik az animáció képei közül az is, amely majd annak előnézeteként lesz felhasználva, ez tipikusan a leghosszabb ideig látható képet jelenti.
+- **Parse:** egy feldolgozott CAFF fájl adatait tartalmazó objektum.
+- **ParseImage:** egy Parse által tartalmazott objektum, amely egy az animáció egy képének (CIFF) adatait tartalmazza.
+- **ImageBuilder:** feladata, hogy egy ParseImage objektumból egy megjeleníthető képet generáljon, kimenete egy Preview objektum, ami a nyers képet és annak hosszát tárolja.
+- **Defines:** a program definícióit és konfigurációs beállításait tartalmazza.
+## Biztonság biztosítása
+
+## Tesztelés
 
 # Szerveralkalmazás
 ## Authentication
