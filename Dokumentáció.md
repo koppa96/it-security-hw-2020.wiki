@@ -31,7 +31,14 @@ Az osztálykönyvtár kifelé egyetlen függvényt biztosít, ennek definíciój
 ## Biztonság biztosítása
 
 ## Tesztelés
+A programot kézzel, saját bemenetekkel, illetve a fuzzer (AFL) segítségével teszteltük, utóbbinak egy példa kimenete alább látható:
 
+<p align="center">
+  <img width="783" height="614" src="https://user-images.githubusercontent.com/6017679/100548943-4331df80-3270-11eb-8e5e-952c1965b036.png"><br>
+<i>AFL egy futtatásának kimenete</i>
+</p>
+
+A fuzzert többször, több számítógépen és környezetben is futtattuk, az eredményekről összességében elmondható, hogy 0 darab crash, illetve 0 darab hang jelentkezett, timeout-ok sajnos időnként, még a a program sebességre történő optimalizálása (a fenti kép még ezelőtt készült) után is előfordultak.
 # Szerveralkalmazás
 ## Authentication
 A felhasználók azonosítását az ASP Identity végzi. Bejelentkezéskor a kapott felhasználói adatok alapján ellenőrzi a jelszó helyességét. A felhasználó adatai (azonosító, szerepkörök) egy sütibe kerülnek tárolásra, amelyet a hívó kliens visszakap. Ez a cookie HttpOnly, azaz a kliens nem tudja JavaScript kódból elérni és módosítani. A kliens a böngésző bezárásakor törlődik, a felhasználó ezáltal kijelentkeztetésre kerül.
