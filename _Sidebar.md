@@ -13,8 +13,12 @@
 
 ### [Dokumentáció](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3)  
 **[1. Natív komponens](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#nat%C3%ADv-komponens)**  
-**[2. Szerveralkalmazás](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#szerveralkalmaz%C3%A1s)**
-* **[2.1. Authentication](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#authentication)**  
-* **[2.2. Authorization](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#authorization)**  
-* **[2.3. Accounting](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#accounting)**  
-* **[2.4. Tesztelés](https://github.com/koppa96/it-security-hw-2020/wiki/Dokument%C3%A1ci%C3%B3#tesztelés)**  
+* **[1.1. Architektúra](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#11-architekt%C3%BAra)**
+* **[1.2. Biztonság biztosítása](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#12-biztons%C3%A1g-biztos%C3%ADt%C3%A1sa)**
+* **[1.3. Tesztelés](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#13-tesztel%C3%A9s)**
+
+**[2. Szerveralkalmazás](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#2-szerveralkalmaz%C3%A1s)**
+* **[2.1. Authentication](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#21-authentication)**  
+* **[2.2. Authorization](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#22-authorization)**  
+* **[2.3. Accounting](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#23-accounting)**  
+* **[2.4. Tesztelés](https://github.com/koppa96/it-security-hw-2020/wiki/3.-f%C3%A1zis:-Dokument%C3%A1ci%C3%B3#24-tesztel%C3%A9s)**  
