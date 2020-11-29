@@ -18,9 +18,11 @@ Az alkalmazás az alábbi három jogosultsági szintet különbözteti meg:
 ## Accounting
 A logolás Serilog használatával történik. A kritikus végpontok hívása logolásra kerül, ennek segítségével utólag felderíthető, ha egy felhasználó például gyanúsan sok kritikus végpontot hívott meg, vagy egyáltalán melyik végpontokat használta.
 
-A logfájlokba mentésre kerül, hogy melyik felhasználó mikor melyik végponton milyen műveletet hajtott végre, és arra milyen státuszkódot kapott válaszul. 
+A kritikus végpontok logolásakor mentésre kerül, hogy melyik felhasználó mikor melyik végponton milyen műveletet hajtott végre, és arra milyen státuszkódot kapott válaszul. Egyéb végpontoknál csak üzleti logikában történő explicit logolás történik, a felhasználó személyazonossága ekkor is rögzítésre kerül.
 
 A logfájlok naponta új indexbe kerülnek, így azok feldolgozhatósága, kereshetősége lényegesen javul.
+
+Logolás egyszerre történik konzolra, valamint az ElasticSearch sinkjére is. Ezek a logok később az ES által könnyen visszakereshetők, vetíthetők, transzformálhatók. Grafikus megjelenítésre a Kibana használata javasolt.
 
 
 
